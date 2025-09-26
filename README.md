@@ -1,0 +1,2 @@
+# astrbot_history_today
+一个简单的astrbot插件，实现每日历史上的今天
